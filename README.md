@@ -5,7 +5,7 @@ Custom platform images for the Analogue Pocket (openFPGA), created by syltendo.
 These images appear in the Pocket's core browser and in tools such as Pocket Sync,
 which display the images found in `Platforms/_images/` on the SD card.
 
-## Included platforms (v1)
+## Included platforms
 
 | File | Platform |
 |---|---|
@@ -18,6 +18,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `pdc.bin` | Pocket Dream Console |
 | `virtualboy.bin` | Virtual Boy |
 | `jaguar.bin` | Atari Jaguar |
+| `cps3re.bin` | Red Earth (Capcom CPS-3) |
 
 ## Installation
 
@@ -45,6 +46,6 @@ as long as you give appropriate credit.
 
 ## Preview
 
-![Overview of the 9 platform images](overview/overview.png)
+![Overview of the 10 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
