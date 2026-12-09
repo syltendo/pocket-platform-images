@@ -1,6 +1,6 @@
-# Pocket Platform Images — by Syltendo
+# Pocket Platform Images — by syltendo
 
-Custom platform images for the Analogue Pocket (openFPGA), created by Syl (syltendo).
+Custom platform images for the Analogue Pocket (openFPGA), created by syltendo.
 
 These images appear in the Pocket's core browser and in tools such as Pocket Sync,
 which display the images found in `Platforms/_images/` on the SD card.
