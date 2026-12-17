@@ -21,6 +21,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `cps3re.bin` | Red Earth (Capcom CPS-3) |
 | `cps3sf3.bin` | Street Fighter III: 3rd Strike (Capcom CPS-3) |
 | `cps3multi.bin` | Capcom CPS-3 (multi-game core) |
+| `stv.bin` | Sega ST-V |
 
 ## Installation
 
@@ -48,6 +49,6 @@ as long as you give appropriate credit.
 
 ## Preview
 
-![Overview of the 12 platform images](overview/overview.png)
+![Overview of the 13 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
