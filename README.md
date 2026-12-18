@@ -22,7 +22,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `cps3sf3.bin` | Street Fighter III: 3rd Strike (Capcom CPS-3) |
 | `cps3multi.bin` | Capcom CPS-3 (multi-game core) |
 | `stv.bin` | Sega ST-V |
-| `salamander.bin` | Salamander (Konami) |
+| `salamander.bin` | Salamander / Life Force (Konami) |
 
 ## Installation
 
