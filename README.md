@@ -23,6 +23,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `cps3multi.bin` | Capcom CPS-3 (multi-game core) |
 | `stv.bin` | Sega ST-V |
 | `salamander.bin` | Salamander / Life Force (Konami) |
+| `taitof3.bin` | Taito F3 System |
 
 ## Installation
 
@@ -50,6 +51,6 @@ as long as you give appropriate credit.
 
 ## Preview
 
-![Overview of the 14 platform images](overview/overview.png)
+![Overview of the 15 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
