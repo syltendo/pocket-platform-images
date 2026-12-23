@@ -25,6 +25,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `salamander.bin` | Salamander / Life Force (Konami) |
 | `taitof3.bin` | Taito F3 System |
 | `atetris.bin` | Tetris (Atari) |
+| `segamodel1.bin` | Sega Model 1 |
 
 ## Installation
 
@@ -52,6 +53,6 @@ as long as you give appropriate credit.
 
 ## Preview
 
-![Overview of the 16 platform images](overview/overview.png)
+![Overview of the 17 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
