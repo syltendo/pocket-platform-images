@@ -29,6 +29,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `battletoads.bin` | Battletoads |
 | `bomberman.bin` | Bomber Man (Irem) |
 | `jtaliens.bin` | Aliens / Thunder Cross / Super Contra (Konami) |
+| `toaplan1.bin` | Toaplan Version 1 (artwork by dyreschlock) |
 
 ## Installation
 
@@ -44,7 +45,10 @@ Also available via pupdate's Platform Image Packs (once listed in `image_packs.j
 
 ## Credits
 
-- Artwork by Syl (syltendo).
+- Artwork by Syl (syltendo), except `toaplan1.bin`.
+- `toaplan1.bin` (Toaplan Version 1) is the artwork of **dyreschlock**
+  (pocket-platform-images, his `toaplan1_c` image), included here with credit
+  to its author. Thank you!
 - Graphic inspiration: the platform art of **dyreschlock**
   (pocket-platform-images) — the hardware-photo style of these images owes a lot
   to his packs. Thank you!
@@ -52,10 +56,11 @@ Also available via pupdate's Platform Image Packs (once listed in `image_packs.j
 ## License
 
 CC BY 4.0 — see [LICENSE](LICENSE). You are free to share and adapt these images,
-as long as you give appropriate credit.
+as long as you give appropriate credit. Exception: `toaplan1.bin` is dyreschlock's
+artwork (see Credits) and is not Syl's to license; credit dyreschlock for it.
 
 ## Preview
 
-![Overview of the 20 platform images](overview/overview.png)
+![Overview of the 21 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
