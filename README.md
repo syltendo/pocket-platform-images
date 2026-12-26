@@ -29,6 +29,7 @@ which display the images found in `Platforms/_images/` on the SD card.
 | `battletoads.bin` | Battletoads |
 | `bomberman.bin` | Bomber Man (Irem) |
 | `jtaliens.bin` | Aliens / Thunder Cross / Super Contra (Konami) |
+| `nintendovs.bin` | Nintendo VS. System |
 | `toaplan1.bin` | Toaplan Version 1 (artwork by dyreschlock) |
 
 ## Installation
@@ -61,6 +62,6 @@ artwork (see Credits) and is not Syl's to license; credit dyreschlock for it.
 
 ## Preview
 
-![Overview of the 21 platform images](overview/overview.png)
+![Overview of the 22 platform images](overview/overview.png)
 
 The `source/` folder holds the same images as 521×165 PNGs.
